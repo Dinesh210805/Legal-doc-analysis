@@ -1,0 +1,110 @@
+# =========================
+# 🔐 Secrets & Environment
+# =========================
+.env
+.env.*
+*.env
+*.key
+*.pem
+secrets.json
+config.yaml
+config.yml
+
+# =========================
+# 🐍 Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# =========================
+# 📦 Dependencies / Packaging
+# =========================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# =========================
+# 🧪 Testing & Coverage
+# =========================
+.coverage
+coverage.xml
+htmlcov/
+.pytest_cache/
+
+# =========================
+# 🧠 AI / ML Artifacts
+# =========================
+models/
+checkpoints/
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.h5
+
+# HuggingFace / Transformers cache
+.cache/
+huggingface/
+hf_cache/
+
+# =========================
+# 📊 Data (CRITICAL)
+# =========================
+data/
+datasets/
+*.csv
+*.tsv
+*.jsonl
+*.parquet
+
+# Allow small sample data
+!data/sample/
+
+# =========================
+# 📄 Scraped / Downloaded Files (SEC etc.)
+# =========================
+downloads/
+raw_docs/
+*.html
+*.htm
+*.pdf
+*.txt
+
+# =========================
+# 📈 Logs & Outputs
+# =========================
+logs/
+*.log
+outputs/
+results/
+
+# =========================
+# 💻 IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# 🖥️ OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# ⚙️ Misc
+# =========================
+*.bak
+*.tmp
+*.cache
